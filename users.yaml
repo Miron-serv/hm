@@ -1,0 +1,12 @@
+user:
+  isAdmin: true
+  name: Alex
+  age: 15
+  placeLive: 'Улица Пушкина, дом Кукушкина'
+  skills:
+    - coding
+    - developing
+    - devopsing include\: \n IaC \n CI/CD
+  animals: [cats, dogs]
+  others:
+    - isGay: true  
