@@ -9,4 +9,4 @@ user:
     - devopsing include\: \n IaC \n CI/CD
   animals: [cats, dogs]
   others:
-    - isGay: true  
+    - isGay: on
